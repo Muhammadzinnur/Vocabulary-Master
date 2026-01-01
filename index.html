@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocabulary Master - Yangi Yil 2026</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <div class="snowflakes" id="snowflakes"></div>
+
+    <div class="container">
+        <header data-aos="fade-down">
+            <div class="header-content">
+                <h1><i class="fas fa-book-open"></i> Vocabulary Master</h1>
+                <p class="subtitle">Ingliz tilini professional darajada Mukhammadamin bilan organing</p>
+                <span class="year-badge"><i class="fas fa-calendar-alt"></i> Yangi Yil 2026</span>
+            </div>
+        </header>
+
+        <div class="stats-bar" data-aos="fade-up">
+            <div class="stat-item">
+                <span class="stat-number" id="totalWords">0</span>
+                <span class="stat-label"><i class="fas fa-book"></i> Jami sozlar</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="todayWords">0</span>
+                <span class="stat-label"><i class="fas fa-calendar-day"></i> Bugun qoshilgan</span>
+            </div>
+        </div>
+
+        <div class="controls" data-aos="fade-up" data-aos-delay="100">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Sozlarni qidir">
+            </div>
+            <button class="btn add-btn" onclick="openModal()">
+                <i class="fas fa-plus-circle"></i> Yangi Soz Qoshish
+            </button>
+        </div>
+
+        <div class="words-grid" id="wordsGrid"></div>
+
+        <div class="empty-state" id="emptyState" style="display: none;" data-aos="zoom-in">
+            <i class="fas fa-book-reader"></i>
+            <h2>Mukhammadamin hali sozlar yooooq</h2>
+            <p>Soz qoshmoqchi bolsangiz qoshish tugmasini bosiiiin</p>
+        </div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2 class="modal-header">
+                <i class="fas fa-language"></i>
+                Yangi Soz Qoshish
+            </h2>
+            <div class="input-group">
+                <label>
+                    <i class="fas fa-flag-usa"></i>
+                    Inglizcha soz
+                </label>
+                <input type="text" id="englishWord" placeholder="Masalan: Beautiful">
+            </div>
+            <div class="input-group">
+                <label>
+                    <i class="fas fa-language"></i>
+                    Ozbekcha tarjima
+                </label>
+                <input type="text" id="uzbekWord" placeholder="Masalan: Chiroyli">
+            </div>
+            <div class="modal-buttons">
+                <button class="btn cancel-btn" onclick="closeModal()">
+                    <i class="fas fa-times"></i> Bekor qilish
+                </button>
+                <button class="btn save-btn" onclick="addWord()">
+                    <i class="fas fa-save"></i> Saqlash
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <script>
+        AOS.init({
+            duration: 800,
+            once: false,
+            offset: 100
+        });
+    </script>
+    <script src="./main.js"></script>
+</body>
+</html>                                                                                                             <!-- Created Avtor: @Mukhammadzinnur -->
